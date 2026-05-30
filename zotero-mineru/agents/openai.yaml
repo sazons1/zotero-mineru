@@ -1,0 +1,3 @@
+display_name: Zotero MinerU
+short_description: Parse Zotero PDFs with MinerU and attach indexed Markdown back to Zotero.
+default_prompt: Parse the selected Zotero paper with MinerU, resolve the Zotero BibTeX citekey, generate mineru_<citekey>.md and mineru_<citekey>_index.json, attach both back to the Zotero item, and summarize the paper using the UAV literature review template.
